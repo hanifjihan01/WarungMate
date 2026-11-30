@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328 72" fill="none">
+  <rect x="2" y="6" width="60" height="60" rx="18" fill="#2F7650"/>
+  <path d="M14 32.5 18.2 22h27.6L50 32.5H14Z" fill="#D7E8C8"/>
+  <path d="M14 32.5h36v2.1c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4v-2.1Z" fill="#F2C66D"/>
+  <path d="M17 39.1v15.4h30V39.1" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 54.5V44h10v10.5" fill="#D7E8C8"/>
+  <path d="M27 54.5V44h10v10.5" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m48.7 16 .9 2.2 2.2.9-2.2.9-.9 2.2-.9-2.2-2.2-.9 2.2-.9.9-2.2Z" fill="#F2C66D"/>
+  <text x="76" y="49" fill="#25352A" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="33" font-weight="750" letter-spacing="-1.8">warungmate</text>
+</svg>

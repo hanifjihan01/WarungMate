@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" fill="none">
+  <defs>
+    <linearGradient id="shell" x1="52" y1="50" x2="135" y2="154" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9eadb"/></linearGradient>
+    <linearGradient id="screen" x1="68" y1="49" x2="122" y2="91" gradientUnits="userSpaceOnUse"><stop stop-color="#173c2b"/><stop offset="1" stop-color="#28583e"/></linearGradient>
+    <linearGradient id="body" x1="76" y1="109" x2="118" y2="169" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8e9d9"/></linearGradient>
+    <filter id="shadow" x="33" y="24" width="124" height="167" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="95" cy="183" rx="43" ry="7" fill="#9dbb99" fill-opacity=".2"/>
+  <circle cx="94" cy="100" r="72" fill="#e1eedf" fill-opacity=".55"/>
+  <path d="M28 126c11-16 22-18 34-10m81-29c11 1 18 7 22 16" stroke="#b6d1b0" stroke-width="2" stroke-linecap="round"/>
+  <path d="m38 65 4-8 4 8 8 4-8 4-4 8-4-8-8-4 8-4Z" fill="#e4bb5b"/>
+  <path d="m148 42 3-6 3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#72aa72"/>
+  <circle cx="145" cy="116" r="3" fill="#dfb958"/><circle cx="38" cy="113" r="2.5" fill="#6ca477"/>
+
+  <ellipse cx="93" cy="179" rx="39" ry="5" fill="#375c42" fill-opacity=".14" filter="url(#shadow)"/>
+  <!-- Antenna and rounded head -->
+  <path d="M92 41V29" stroke="#5c9468" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="92" cy="25" r="7" fill="#6ca477" stroke="#fff" stroke-width="3"/>
+  <path d="M57 57c0-10 8-18 18-18h35c12 0 21 9 21 21v29c0 12-9 21-21 21H75c-10 0-18-8-18-18V57Z" fill="url(#shell)" stroke="#6a9a70" stroke-width="3"/>
+  <rect x="65" y="51" width="58" height="45" rx="17" fill="url(#screen)"/>
+  <path d="M79 70c3-5 8-5 11 0m10 0c3-5 8-5 11 0" stroke="#79f0b0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="84" cy="72" r="2" fill="#e6fff2"/><circle cx="105" cy="72" r="2" fill="#e6fff2"/>
+  <path d="M84 84c5 4 14 4 19 0" stroke="#7be9a9" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="61" cy="74" r="5" fill="#9cc9a1"/><circle cx="127" cy="74" r="5" fill="#9cc9a1"/>
+
+  <!-- Body, short arms and feet -->
+  <path d="M73 110c0-7 6-12 13-12h14c8 0 14 6 14 14v29H73v-31Z" fill="url(#body)" stroke="#6a9a70" stroke-width="3"/>
+  <path d="M68 116c-7 2-10 7-10 14v10m61-24c7 2 10 7 10 14v6" stroke="#6a9a70" stroke-width="7" stroke-linecap="round"/>
+  <path d="M58 141v4m71-4v4" stroke="#4f865d" stroke-width="7" stroke-linecap="round"/>
+  <rect x="82" y="119" width="22" height="17" rx="7" fill="#e0f2df" stroke="#7daf7d" stroke-width="2"/>
+  <path d="m89 127 3-3 3 3 3-3" stroke="#4f9561" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81 141v11m18-11v11" stroke="#5d9367" stroke-width="7" stroke-linecap="round"/>
+  <path d="M76 156h10m9 0h10" stroke="#356c4d" stroke-width="7" stroke-linecap="round"/>
+</svg>

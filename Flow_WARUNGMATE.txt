@@ -1,0 +1,121 @@
+WARUNGMATE APPLICATION FLOW SUMMARY
+===================================
+
+ABOUT THE APPLICATION
+---------------------
+WarungMate is a web application that helps small shop owners manage products,
+record sales, monitor stock, and understand business performance. Its AI assistant
+summarizes recorded business data and offers practical suggestions.
+
+MAIN FLOW
+---------
+Start the application
+  -> If Firebase Authentication is enabled, the user signs in or creates an account
+  -> If Firebase is not configured, the app runs in Demo Mode
+  -> Business data loads from local device storage; Firebase accounts also use
+     Firestore for synchronization
+  -> The user navigates through Dashboard, Inventory, Sales, Reports, and AI Assistant
+
+1. DASHBOARD
+------------
+The dashboard provides a quick view of the shop's current performance:
+- Revenue and number of transactions recorded today
+- Estimated profit based on the difference between selling and cost prices
+- Number of active products
+- A sales chart for the selected period
+- Alerts for out-of-stock or low-stock products
+- Recent transactions and best-selling products
+
+Users can go directly to sales recording or review stock alerts that need attention.
+
+2. INVENTORY
+------------
+Product flow:
+  Open the product list
+  -> Search by name or filter by category
+  -> Add a product, edit its details, adjust its stock, or delete it
+
+Product details include a name, category, optional photo, cost price, selling price,
+stock quantity, low-stock threshold, and unit. Product prices and business amounts
+are displayed in USD. The product list shows 5 products per page.
+
+Stock adjustment:
+  Choose Adjust stock
+  -> Select stock received or stock removed
+  -> Enter the quantity and a note
+  -> Save
+  -> The stock level updates and the activity appears in Stock history
+
+Stock status is determined automatically:
+- Out of stock: the quantity is zero or less
+- Low stock: some stock remains, but it is at or below the minimum threshold
+- In stock: the quantity is above the minimum threshold
+
+Deleting a product removes it from the inventory list. Existing sales and stock
+movement records are retained.
+
+3. SALES
+--------
+Transaction flow:
+  Search for an in-stock product
+  -> Add products to the cart
+  -> Set quantities without exceeding available stock
+  -> Review the subtotal, estimated profit, and total due
+  -> Confirm the sale
+  -> The transaction is recorded and product stock is reduced
+  -> An outgoing stock movement and the new transaction appear in their histories
+
+The product list shows 6 products per page. Sales history displays the latest
+transactions and uses pagination. The New transaction panel sits beside Available
+products, and both panels scroll with the page.
+
+4. REPORTS
+----------
+Users can choose a reporting period of 7 days, 21 days, 1 month, or 2 months. The
+page presents revenue, estimated profit, best-selling products, and stock status
+for that period.
+
+When requested, the AI assistant generates a report summary from recorded sales
+and stock data. It can include a comparison with the previous period, identify
+out-of-stock or low-stock products, and suggest next steps.
+
+5. AI ASSISTANT
+---------------
+Users can type a question or choose a suggested prompt, such as which products
+need restocking or which products sell best. WarungMate sends relevant business
+data together with the question to Firebase AI Logic.
+
+Available inference modes:
+- Hybrid: prefers on-device inference and can fall back to cloud inference
+- On-device only: uses on-device inference on supported devices
+- Cloud only: uses cloud inference
+
+The response shows its inference source when available. AI provides initial
+suggestions based on recorded data; the user remains responsible for business
+decisions. AI features require Firebase AI Logic and App Check configuration.
+
+DATA STORAGE FLOW
+-----------------
+Demo Mode:
+  Changes are saved in browser storage on the current device.
+
+Firebase account:
+  Local data is used for a quick initial display
+  -> The app listens for Firestore updates
+  -> Changes are saved to Firestore after a short delay
+  -> If synchronization fails, the data remains on the device and the app displays
+     a synchronization notice
+
+The main data records are Products, Transactions, and Stock movements. Each sale
+stores product names, quantities, selling prices, and cost prices at the time of
+the transaction. This allows sales history to remain usable even if a product is
+later edited or deleted.
+
+TYPICAL DAILY WORKFLOW
+----------------------
+1. The owner adds products and enters prices and low-stock thresholds.
+2. The owner records incoming stock when new goods arrive.
+3. When a customer shops, the owner adds products to the cart and completes the sale.
+4. WarungMate updates stock, revenue, profit, and history automatically.
+5. The Dashboard and Reports show business performance; alerts and the AI Assistant
+   help identify products that need restocking or attention.
