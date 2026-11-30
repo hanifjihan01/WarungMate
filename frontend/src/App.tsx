@@ -535,7 +535,8 @@ function SalesPage({ data, setData }: { data: BusinessData; setData: Dispatch<Se
     }))
     setConfirmOpen(false); setCart({}); setTransactionPage(0); setDone(true); window.setTimeout(() => setDone(false), 3200)
   }
-
+  
+//cart
   const cartPanel = <aside className="panel cart-panel"><div className="cart-title"><span className="round-icon"><ShoppingCart size={17} /></span><span><b>New sale</b><small>{cartItems.reduce((sum, item) => sum + item.quantity, 0)} items selected</small></span></div>
 
 
