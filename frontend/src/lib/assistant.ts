@@ -54,6 +54,9 @@ function summarizeBusiness(data: BusinessData, periodDays = 7) {
 }
 
 export async function askBusinessAssistant(question: string, data: BusinessData, mode: AiMode, onProgress: (value: number) => void, periodDays = 7) {
+  if (mode === 'on-device' && !(globalThis as typeof globalThis & { LanguageModel?: unknown }).LanguageModel) {
+    throw new Error('On-device AI is not available in this browser. Use desktop Chrome 139 or newer, or switch to Hybrid or Cloud only.')
+  }
   if (!firebaseApp) throw new Error('Firebase AI Logic is not configured. Add Firebase configuration to enable the model.')
   if (!appCheck) throw new Error('App Check is not configured. Add the App Check site key to frontend/.env.local, then reload the app.')
   const ai = getAI(firebaseApp, { backend: new GoogleAIBackend() })
